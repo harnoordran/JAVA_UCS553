@@ -17,7 +17,7 @@ public class Lab1{
     }
 }
 
-// Question 2
+// Question 2   
 public class Lab1{
     static boolean isAlpha(char ch){
         if((ch >= 'A' && ch <= 'Z' ) || (ch >= 'a' || ch <= 'z')){
